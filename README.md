@@ -17,7 +17,7 @@ Ouvrir [GraphiQL](http://localhost:8082/graphiql). La console H2 est disponible 
 
 Je crée un compte `EPARGNE` avec un solde initial de 2 345,75. La mutation `saveCompte` renvoie son identifiant, que je réutilise pour la suite.
 
-![Screenshot 2026-12-08 214100.png](../../../../../../Pictures/Screenshots/Screenshot%202026-12-08%20214100.png)
+![img_4.png](img_4.png)
 
 
 La requête `allComptes` affiche le compte, son solde, sa date de création et son type.
